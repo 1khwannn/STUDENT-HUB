@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "STUDENTHUB",
+    "slug": "studenthub",
+    "version": "1.0.0",
+    "scheme": "studenthub",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studenthub.school"
+    },
+    "android": {
+      "package": "com.studenthub.school",
+      "adaptiveIcon": {
+        "backgroundColor": "#EAF1FF"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
